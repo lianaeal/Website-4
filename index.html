@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#493225">
+  <title>Liana Cafe | کافه لیانا</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="topbar">
+  <a class="brand" href="#home">☕ <span>LIANA</span> CAFE</a>
+  <button class="menu-toggle" aria-label="باز کردن منو" onclick="document.querySelector('.nav-links').classList.toggle('open')">☰</button>
+  <nav class="nav-links">
+    <a href="#home">خانه</a><a href="#menu">منوی کافه</a><a href="#about">درباره ما</a><a href="#contact">ارتباط با ما</a>
+  </nav>
+</header>
+
+<main>
+<section class="hero" id="home">
+  <div class="hero-shade"></div>
+  <div class="hero-copy">
+    <p class="eyebrow">A LITTLE MOMENT OF JOY</p>
+    <h1>هر فنجان،<br><em>یک حال خوب</em></h1>
+    <p class="hero-text">به لیانا کافه خوش اومدی؛ جایی برای عطر قهوه، طعم‌های دوست‌داشتنی و لحظه‌های آرام.</p>
+    <a class="button" href="#menu">منوی ما <span>←</span></a>
+  </div>
+  <div class="hero-stamp"><span>BREWED</span><b>WITH</b><span>LOVE ♡</span></div>
+  <div class="hero-bottom">GOOD COFFEE · GOOD MOOD · GOOD DAYS</div>
+</section>
+
+<section class="welcome section-wrap">
+  <p class="eyebrow brown">به دنیای لیانا خوش آمدی</p>
+  <h2>یک مکث شیرین<br>در شلوغی روزمره</h2>
+  <p>از اولین جرعه قهوه تا آخرین تکه دسر، همه‌چیز برای ساختن یک خاطره خوشمزه آماده است.</p>
+  <div class="welcome-line"><span>✦</span></div>
+</section>
+
+<section class="menu-section" id="menu">
+  <div class="section-wrap">
+    <p class="eyebrow brown">TASTE THE MOMENT</p>
+    <h2 class="section-title">منوی <em>لیانا</em></h2>
+    <p class="section-subtitle">انتخاب کن و از طعمش لذت ببر.</p>
+    <div class="filters" role="group" aria-label="دسته‌بندی منو">
+      <button class="filter active" data-filter="all">همه</button>
+      <button class="filter" data-filter="drink">نوشیدنی‌ها</button>
+      <button class="filter" data-filter="food">غذا و میان‌وعده</button>
+      <button class="filter" data-filter="dessert">کیک و دسر</button>
+    </div>
+    <div class="menu-grid">
+      <article class="menu-card" data-category="drink"><div class="item-art coffee">☕</div><div class="item-info"><span class="tag">نوشیدنی گرم</span><h3>اسپرسو</h3><p>قهوه‌ای اصیل با عطر و طعم عمیق</p><b>۸۰,۰۰۰ تومان</b></div></article>
+      <article class="menu-card" data-category="drink"><div class="item-art latte">🥛</div><div class="item-info"><span class="tag">نوشیدنی گرم</span><h3>لاته</h3><p>ترکیب دلنشین اسپرسو و شیر</p><b>۱۲۰,۰۰۰ تومان</b></div></article>
+      <article class="menu-card" data-category="drink"><div class="item-art ice">🧋</div><div class="item-info"><span class="tag">نوشیدنی سرد</span><h3>آیس کافی</h3><p>خنک، دلچسب و پر از انرژی</p><b>۱۳۰,۰۰۰ تومان</b></div></article>
+      <article class="menu-card" data-category="drink"><div class="item-art tea">🍵</div><div class="item-info"><span class="tag">نوشیدنی گرم</span><h3>چای ماسالا</h3><p>چای معطر با ادویه‌های گرم</p><b>۱۱۰,۰۰۰ تومان</b></div></article>
+      <article class="menu-card" data-category="food"><div class="item-art burger">🍔</div><div class="item-info"><span class="tag">غذا</span><h3>برگر مخصوص</h3><p>یک انتخاب خوشمزه و سیرکننده</p><b>۲۲۰,۰۰۰ تومان</b></div></article>
+      <article class="menu-card" data-category="food"><div class="item-art sandwich">🥪</div><div class="item-info"><span class="tag">میان‌وعده</span><h3>ساندویچ گریل</h3><p>گرم و برشته، مناسب یک عصر دلپذیر</p><b>۱۵۰,۰۰۰ تومان</b></div></article>
+      <article class="menu-card" data-category="dessert"><div class="item-art cake">🍰</div><div class="item-info"><span class="tag">کیک و دسر</span><h3>چیزکیک</h3><p>لطیف و خامه‌ای با طعمی متعادل</p><b>۱۱۰,۰۰۰ تومان</b></div></article>
+      <article class="menu-card" data-category="dessert"><div class="item-art brownie">🍫</div><div class="item-info"><span class="tag">کیک و دسر</span><h3>براونی شکلاتی</h3><p>انتخابی دلچسب برای عاشقان شکلات</p><b>۹۰,۰۰۰ تومان</b></div></article>
+    </div>
+    <p class="menu-note">* قیمت‌ها نمونه هستند و می‌توانی آن‌ها را مطابق منوی واقعی تغییر بدهی.</p>
+  </div>
+</section>
+
+<section class="about-section" id="about">
+  <div class="about-inner">
+    <div class="about-mark">L<span>✦</span></div>
+    <div><p class="eyebrow">OUR LITTLE STORY</p><h2>داستانی به رنگ<br><em>قهوه و آرامش</em></h2>
+    <p>لیانا کافه با یک ایده ساده شکل گرفته: ساختن فضایی گرم و صمیمی تا هرکس بتواند برای چند دقیقه از شلوغی فاصله بگیرد و از چیزهای کوچک لذت ببرد.</p>
+    <div class="features"><span>✦ طعم‌های دوست‌داشتنی</span><span>✦ حال‌وهوای گرم</span><span>✦ لحظه‌های به‌یادماندنی</span></div></div>
+  </div>
+</section>
+
+<section class="contact-section section-wrap" id="contact">
+  <p class="eyebrow brown">LET'S KEEP IN TOUCH</p>
+  <h2 class="section-title">با ما در <em>ارتباط باش</em></h2>
+  <p class="section-subtitle">برای دیدن خبرها و همراه شدن با لیانا، ما را دنبال کن.</p>
+  <div class="contact-card">
+    <div class="contact-icon">♡</div>
+    <h3>فاطمه جهانی‌کیا</h3><p>مدیریت لیانا کافه</p>
+    <a href="https://t.me/lianaeal" target="_blank" rel="noopener">✈ تلگرام <b>@lianaeal</b></a>
+    <a href="https://instagram.com/lianaeal" target="_blank" rel="noopener">◎ اینستاگرام <b>@lianaeal</b></a>
+  </div>
+</section>
+</main>
+<footer><a class="brand" href="#home">☕ LIANA CAFE</a><p>با عشق برای لحظه‌های شیرین شما 🤎</p><small>© 2026 LIANA CAFE · ALL RIGHTS RESERVED</small></footer>
+<script src="script.js"></script>
+</body>
+</html>
